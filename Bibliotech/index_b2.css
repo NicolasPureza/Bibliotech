@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F8F7F5;
+    font-family: "Montserrat", sans-serif;
+}
+
+.itens{
+    display: flex;
+    gap: 25px;
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+.itens p:hover{
+    color: #BE580F;
+    cursor: pointer;    
+    transition: 0.3s;
+    transform: scale(1.09);
+}
+
+.botao{
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    background-color: #BE580F;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.image_container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.image_container{
+    width: 150px;
+    height: 65px;
+}
+
+header{
+    justify-content: space-around;
+    display: flex;
+    align-items: center;
+    display: flex;
+    margin-top: 0.5%;
+}
+
+#inicio{
+    height: 98vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-image: linear-gradient(to top, #000000dc 5%,#313131ad), url("assets/capa.jpeg");
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero h1{
+    font-size: 75px;
+}
+
+.hero p{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}   
+
+.input_container{
+    padding: 5px;
+    border-radius: 10px;
+    background: linear-gradient(to top, #bcbcbc2d, #ececec18 80%, #bcbcbc2d);
+    border: 1px solid #d9d9d92b;
+    backdrop-filter: blur(3px);    
+    display: flex;
+    width: 800px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}   
+
+.pesquisa::placeholder {
+    opacity: 0.6;
+    padding: 0 50px;
+    background-image: url(assets/lupa.png);
+    background-size: 16px;
+    background-repeat: no-repeat;
+    background-position: 15px center;
+}
+
+.pesquisa{
+    width: 68%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 1.2em;
+    border-radius: 10px;
+}
+
+.botao-explorer {
+    width: 30%;
+    height: 40px;
+}
+
+.botaocard {
+    color: #BE580F;
+    background-color: #F8EEE5;
+    margin-top: auto;
+    font-size: 15px;
+    font-weight: 600;
+    width: 100%;
+    height: 10%;
+    border: 0cap;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cards{
+    display: flex;
+    height: 80vh;
+    padding: 2vw;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #F8F7F5 ;
+
+}
+
+.card img{
+   width: 200px;
+   height: 300px;
+   border-radius: 5px;
+}
+
+span{
+    color: #BE580F;
+}
+
+.card{
+    background-color: white;
+    width: 40vh;
+    height: 75vh;
+    display: flex;
+    border-radius: 10px;
+    flex-direction: column;
+    border: 3vh solid white;
+    font-size: 1.8vh;
+    
+}
+
+.card h2{
+    margin-top: 10px;
+}
+
+.card p{
+    margin-top: 10px;
+}
+
+.arrivals{
+  
+    background-color:#F8F7F5;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-top: 20px;
+}
+
+.arrivals p{
+    margin-right: 30px;
+    color:#000000;
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+
+.arrivals p:hover{
+    color: #BE580F;
+    cursor: pointer;    
+    transition: 0.3s;
+    transform: scale(1.09);
+}
+
+.arrivals h1{
+    margin-left: 30px;
+}
+#Meio{
+    background-color: #F8F7F5;
+}
+
+#mid_meio{
+    background:#ffefe4dc;
+    padding:80px 0;
+    /* display: flex; */
+    flex-direction: column;
+}
+
+.events_container{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;    
+    flex-direction: column;
+    gap:30px;
+}
+
+.event_card{
+    background:white;
+    width:325px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.data{
+    background:#f4e7dd;
+    width:50px;
+    text-align:center;
+    padding:8px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.dia{
+    font-size:18px;
+    font-weight:bold;
+    display:block;
+}
+
+.mes{
+    font-size:12px;
+    color:#a45a2a;
+}
+
+.event_card p{
+    font-size:14px;
+    color:#555;
+}
+
+.event_card a{
+    color:#c26a2e;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+
+.card1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 90px;
+    padding: 0vh 4vw;
+}
+
+.events-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-right: 30px solid;
+    border-left: 30px solid;
+    border-color: transparent;
+    border-right: 10vh solid transparent;
+    border-left: transparent 10vh solid;
+    border-bottom: 5vh solid transparent;
+}
+
+.subtitle{
+    font-size:12px;
+    letter-spacing:2px;
+    color:#e25408;
+    display:block;
+   
+}
+
+.calendar-btn{
+    padding:10px 20px;
+    background:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.help{
+    background-color: #F8F7F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 50px 0;
+}
+
+.help h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sub{
+    color: gray;
+    margin-bottom: 40px;
+}
+
+.help-container{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.help-box{
+    max-width: 250px;
+}
+
+.icon{
+    background: #c96a1b;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px;
+}
+
+.footer{
+    background:#2b1709;
+    color:white;
+    padding:50px 80px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.footer-col{
+    max-width:250px;
+    line-height: 1.8;
+}
+
+.footer-col h3{
+    color:#ff8c32;
+}
+
+
+.footer-col h4{
+    margin-bottom:10px;
+}
+
+.footer-col p{
+    font-size:14px;
+    margin:6px 0;
+}
+
+.social span{
+    margin-right:10px;
+    font-size:20px;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:40px;
+    font-size:13px;
+    color:#ccc;
+}
